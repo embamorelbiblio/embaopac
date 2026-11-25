@@ -744,11 +744,6 @@ INV: 6302
 RETIRÓ EL: 02/10/2026
 PRESTADO
 
-LIBRO: Las venas abiertas de América Latina
-INV: 5787
-RETIRÓ EL: 06/10/2026
-PRESTADO
-
 LIBRO: Diálogos entre arte y terapia : del "arte psicótico" al desarrollo de la arteterapia y sus aplicaciones
 INV: 5954
 RETIRÓ EL: 06/10/2026
@@ -799,21 +794,6 @@ INV: 7911
 RETIRÓ EL: 20/10/2026
 PRESTADO
 
-LIBRO: Escuela de dibujo de anatomía : humana, animal y comparada
-INV: 120
-RETIRÓ EL: 20/10/2026
-PRESTADO
-
-LIBRO: Sobre lo espiritual en el arte
-INV: 7861
-RETIRÓ EL: 22/10/2026
-PRESTADO
-
-LIBRO: Kandinsky
-INV: 8086
-RETIRÓ EL: 22/10/2026
-PRESTADO
-
 LIBRO: Psicologia de la conducta
 INV: 6023
 RETIRÓ EL: 23/10/2026
@@ -859,16 +839,6 @@ INV: 3626
 RETIRÓ EL: 28/10/2026
 PRESTADO
 
-LIBRO: Los grandes escultores : Bernini
-INV: 1794
-RETIRÓ EL: 28/10/2026
-PRESTADO
-
-LIBRO: Los grandes escultores : Bernini
-INV: 8017
-RETIRÓ EL: 28/10/2026
-PRESTADO
-
 LIBRO: Los grandes escultores : La escuela de Bernini
 INV: 1795
 RETIRÓ EL: 28/10/2026
@@ -877,31 +847,6 @@ PRESTADO
 LIBRO: José de Ribera
 INV: 1767
 RETIRÓ EL: 30/10/2026
-PRESTADO
-
-LIBRO: Las aventuras del capitan alatriste:limpieza de sangre
-INV: 3284
-RETIRÓ EL: 02/11/2026
-PRESTADO
-
-LIBRO: Hounds. Vol. 1
-INV: 3690
-RETIRÓ EL: 02/11/2026
-PRESTADO
-
-LIBRO: Velazquez
-INV: 829
-RETIRÓ EL: 03/11/2026
-PRESTADO
-
-LIBRO: Velazquez
-INV: 830
-RETIRÓ EL: 03/11/2026
-PRESTADO
-
-LIBRO: Arte románico
-INV: 8112
-RETIRÓ EL: 05/11/2026
 PRESTADO
 
 LIBRO: Asi se dibuja
@@ -1004,46 +949,6 @@ INV: 6375
 RETIRÓ EL: 12/11/2026
 PRESTADO
 
-LIBRO: La arquitectura gotica
-INV: 591
-RETIRÓ EL: 13/11/2026
-PRESTADO
-
-LIBRO: Teoria de la imagen
-INV: 8284
-RETIRÓ EL: 13/11/2026
-PRESTADO
-
-LIBRO: El románico
-INV: 1177
-RETIRÓ EL: 13/11/2026
-PRESTADO
-
-LIBRO: Desarrollo cognitivo y educación I
-INV: 7396
-RETIRÓ EL: 13/11/2026
-PRESTADO
-
-LIBRO: Rembrandt
-INV: 8336
-RETIRÓ EL: 16/11/2026
-PRESTADO
-
-LIBRO: Rembrandt
-INV: 9960
-RETIRÓ EL: 16/11/2026
-PRESTADO
-
-LIBRO: Rembrandt
-INV: 6491
-RETIRÓ EL: 16/11/2026
-PRESTADO
-
-LIBRO: Las claves del arte barroco
-INV: 10419
-RETIRÓ EL: 16/11/2026
-PRESTADO
-
 LIBRO: Novena poesia vertical. decima poesia vertical
 INV: 4625
 RETIRÓ EL: 17/11/2026
@@ -1064,7 +969,22 @@ INV: 406
 RETIRÓ EL: 18/11/2026
 PRESTADO
 
-LIBRO: Sombra y enigma de Velázquez
-INV: 7745
-RETIRÓ EL: 18/11/2026
+LIBRO: Cyber Six. 2
+INV: 9230
+RETIRÓ EL: 20/11/2026
+PRESTADO
+
+LIBRO: Cyber Six. 3
+INV: 9231
+RETIRÓ EL: 20/11/2026
+PRESTADO
+
+LIBRO: Ciber Six. 4
+INV: 9229
+RETIRÓ EL: 20/11/2026
+PRESTADO
+
+LIBRO: La musica del barroco
+INV: 5481
+RETIRÓ EL: 20/11/2026
 PRESTADO

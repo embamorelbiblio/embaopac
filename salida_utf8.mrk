@@ -1648,17 +1648,17 @@
 =942  ##$cBK
 =952  ##$p111$10$2ddc$aLPL$bLPL$c$k$o750.92 FAR$e$5$7
 
-=LDR  10005nmm  2200000 a 4500
+=LDR  10008nmm  2200000 a 4500
 =001  000112
 =003  AR-QuEMBA
-=005  20260630000000.0
-=008  306020n        ||||||||||||||000 | spa||
+=005  20261124000000.0
+=008  306020s1961    ||||||||||||||000 | spa||
 =040  ##$cAR-QuEMBA
 =100  1#$aSalmi, Mario
 =245  10$aLa miniatura italiana
-=260  ##$aLabor
+=260  ##$aBarcelona$bLabor$c1961
 =942  ##$cBK
-=952  ##$p112$10$2ddc$aLPL$bLPL$c$k$oA1-109 $e$5$7
+=952  ##$p112$10$2ddc$aLPL$bLPL$c$k$o751.77 SAL$e$5$7
 
 =LDR  10220nmm  2200000 a 4500
 =001  000113
@@ -7234,7 +7234,7 @@
 =LDR  10020nmm  2200000 a 4500
 =001  000547
 =003  AR-QuEMBA
-=005  20261023000000.0
+=005  20261124000000.0
 =008  222020s2006    ||||||||||||||000 | spa||
 =020  ##$a9870512232
 =040  ##$cAR-QuEMBA
@@ -100400,7 +100400,7 @@
 =LDR  10021nmm  2200000 a 4500
 =001  007918
 =003  AR-QuEMBA
-=005  20261023000000.0
+=005  20261124000000.0
 =008  222020s2006    ||||||||||||||000 | spa||
 =020  ##$a9780512232
 =040  ##$cAR-QuEMBA
@@ -100414,7 +100414,7 @@
 =LDR  10022nmm  2200000 a 4500
 =001  007919
 =003  AR-QuEMBA
-=005  20261023000000.0
+=005  20261124000000.0
 =008  222020s2006    ||||||||||||||000 | spa||
 =020  ##$a9870512232
 =040  ##$cAR-QuEMBA
@@ -100423,7 +100423,7 @@
 =260  ##$aBuenos Aires$bHonorable Camara de Senadores de la Provincia de Bs. As.$c2006
 =300  0#$a198p.
 =942  ##$cBK
-=952  ##$p7919$10$2ddc$aLPL$bLPL$c$k$o751.73 SOR$e$5$7
+=952  ##$p7919$10$2ddc$aLPL$bLPL$c$kDON$o751.73 SOR$e$5$7
 
 =LDR  10022nmm  2200000 a 4500
 =001  007920
@@ -131347,7 +131347,7 @@
 =LDR  10017nmm  2200000 a 4500
 =001  010153
 =003  AR-QuEMBA
-=005  20260629000000.0
+=005  20261124000000.0
 =008  316020s1994    ||||||||||||||000 | spa||
 =040  ##$cAR-QuEMBA
 =100  1#$aPerez, Ludovico
@@ -131356,7 +131356,7 @@
 =300  0#$a56 p.
 =500  0#$aFotocopia anillada
 =942  ##$cBK
-=952  ##$p10153$10$2ddc$aLPL$bLPL$c$k$o760 PER$e$5$7
+=952  ##$p10153$10$2ddc$aLPL$bLPL$c$k$o751 PER$e$5$7
 
 =LDR  10014nmm  2200000 a 4500
 =001  010154
@@ -135581,3 +135581,30 @@
 =505  0#$tEditorial (15) -- Relevés d´apprenti: Esnaola, Rosquellas y la Misa a tres voces 1824 / Bernardo Illari (17) -- Ejemplos de reiteración gráfica en el abordaje de la altura del sonido. Siglos IX al XX / Diana Fernández Calvo (69) -- El Kyriale-tonario del Museo Larreta de Buenos Aires. Presentación, descripción y apuntes para su estudio / Claudio Morla (113)
 =942  ##$cBK
 =952  ##$p10469$10$2ddc$aLPL$bLPL$c$k$o780.72 MUS$e$5$7
+
+=LDR  10017nmc  2200000 a 4500
+=001  010470
+=003  AR-QuEMBA
+=005  20261124000000.0
+=008  246120s1971    ||||||||||||||000 | spa||
+=020  ##$a843420018X
+=040  ##$cAR-QuEMBA
+=100  1#$aParramon, Jose M.
+=245  10$aEl autorretrato$bTemas para pintar
+=260  ##$aBarcelona$bIntituto Parramon $c1971
+=300  0#$a112 p.
+=490  #0$aAprender haciendo
+=942  ##$cBK
+=952  ##$p10470$10$2ddc$aLPL$bLPL$c$kDON$o751 PAR$e$5$7
+
+=LDR  10008nmm  2200000 a 4500
+=001  010471
+=003  AR-QuEMBA
+=005  20261124000000.0
+=008  246120s1961    ||||||||||||||000 | spa||
+=040  ##$cAR-QuEMBA
+=100  1#$aSalmi, Mario
+=245  10$aLa miniatura italiana
+=260  ##$aBarcelona$bLabor$c1961
+=942  ##$cBK
+=952  ##$p10471$10$2ddc$aLPL$bLPL$c$k$o751.77 SAL$e$5$7
