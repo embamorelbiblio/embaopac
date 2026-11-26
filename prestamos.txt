@@ -649,16 +649,6 @@ INV: 1917
 RETIRÓ EL: 31/08/2026
 PRESTADO
 
-LIBRO: El mundo mágico de las brujas
-INV: 10291
-RETIRÓ EL: 02/09/2026
-PRESTADO
-
-LIBRO: Hadas
-INV: 10408
-RETIRÓ EL: 02/09/2026
-PRESTADO
-
 LIBRO: Much'as figures decoratives
 INV: 9396
 RETIRÓ EL: 04/09/2026
@@ -849,26 +839,6 @@ INV: 1767
 RETIRÓ EL: 30/10/2026
 PRESTADO
 
-LIBRO: Asi se dibuja
-INV: 131
-RETIRÓ EL: 05/11/2026
-PRESTADO
-
-LIBRO: Curso de dibujo y pintura
-INV: 139
-RETIRÓ EL: 05/11/2026
-PRESTADO
-
-LIBRO: Curso de dibujo y pintura
-INV: 9361
-RETIRÓ EL: 05/11/2026
-PRESTADO
-
-LIBRO: Ribera
-INV: 8338
-RETIRÓ EL: 05/11/2026
-PRESTADO
-
 LIBRO: Las vanguardias artísticas del siglo XX
 INV: 2534
 RETIRÓ EL: 05/11/2026
@@ -987,4 +957,29 @@ PRESTADO
 LIBRO: La musica del barroco
 INV: 5481
 RETIRÓ EL: 20/11/2026
+PRESTADO
+
+LIBRO: Paradoja y genio, aforismos
+INV: 5226
+RETIRÓ EL: 25/11/2026
+PRESTADO
+
+LIBRO: La bestia debe morir
+INV: 4190
+RETIRÓ EL: 25/11/2026
+PRESTADO
+
+LIBRO: Apuntes de didactica de la musica
+INV: 5310
+RETIRÓ EL: 25/11/2026
+PRESTADO
+
+LIBRO: Adiestramiento elemental para musicos
+INV: 10474
+RETIRÓ EL: 25/11/2026
+PRESTADO
+
+LIBRO: La interpretacion musical
+INV: 5622
+RETIRÓ EL: 25/11/2026
 PRESTADO
