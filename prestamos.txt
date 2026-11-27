@@ -454,29 +454,9 @@ INV: 7565
 RETIRÓ EL: 21/04/2026
 PRESTADO
 
-LIBRO: Poster- selected from the graphis annuals
-INV: 2067
-RETIRÓ EL: 24/04/2026
-PRESTADO
-
-LIBRO: Pintando y dibujando flores
-INV: 6439
-RETIRÓ EL: 24/04/2026
-PRESTADO
-
-LIBRO: Alack Sinner
-INV: 3683
-RETIRÓ EL: 24/04/2026
-PRESTADO
-
 LIBRO: Antropología del cuerpo y modernidad
 INV: 8149
 RETIRÓ EL: 28/04/2026
-PRESTADO
-
-LIBRO: Guía de fotografía digital
-INV: 10235
-RETIRÓ EL: 29/04/2026
 PRESTADO
 
 LIBRO: Estética : historia y fundamentos
@@ -622,11 +602,6 @@ PRESTADO
 LIBRO: Una psicoterapia por el arte : teoría y técnica
 INV: 5956
 RETIRÓ EL: 12/08/2026
-PRESTADO
-
-LIBRO: Dibujo de cabeza y mano
-INV: 146
-RETIRÓ EL: 13/08/2026
 PRESTADO
 
 LIBRO: Dragon Ball. 12
@@ -982,4 +957,14 @@ PRESTADO
 LIBRO: La interpretacion musical
 INV: 5622
 RETIRÓ EL: 25/11/2026
+PRESTADO
+
+LIBRO: La maravillosa aventura del hombre en el arte : apuntes
+INV: 1152
+RETIRÓ EL: 26/11/2026
+PRESTADO
+
+LIBRO: Historia de la pintura. 2
+INV: 6060
+RETIRÓ EL: 26/11/2026
 PRESTADO

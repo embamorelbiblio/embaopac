@@ -82584,18 +82584,20 @@
 =942  ##$cBK
 =952  ##$p6622$10$2ddc$aLPL$bLPL$c$k$o759.982 PIN$e$5$7
 
-=LDR  10018nmm  2200000 a 4500
+=LDR  10025nmm  2200000 a 4500
 =001  006623
 =003  AR-QuEMBA
-=005  20260629000000.0
-=008  127020n        ||||||||||||||000 | spa||
+=005  20261126000000.0
+=008  127020s2008    ||||||||||||||000 | spa||
+=020  ##$a9789872470708
 =040  ##$cAR-QuEMBA
-=700  0#$aJosé Luis Caivano
-=700  0#$aMabel Amanda López
-=245  10$aColor : ciencia, tecnología y enseñanza
-=260  ##$aBuenos Aires : Grupo Argentino del Color, 2008
+=700  1#$aCaivano, Jose Luis$ecompilador
+=700  1#$aLópez, Mabel Amanda$ecompilador
+=245  10$aColor : ciencia, tecnología y enseñanza$bArgencolor 2006
+=260  ##$aBuenos Aires $bGrupo Argentino del Color$c2008
+=300  0#$a193 p.
 =942  ##$cBK
-=952  ##$p6623$10$2ddc$aLPL$bLPL$c$k$oAPV - 028 $e$5$7
+=952  ##$p6623$10$2ddc$aLPL$bLPL$c$kDON$o752 CAI$e$5$7
 
 =LDR  10018nmm  2200000 a 4500
 =001  006624
@@ -82640,19 +82642,21 @@
 =942  ##$cBK
 =952  ##$p6626$10$2ddc$aLPL$bLPL$c$k$oAPV - 031 $e$5$7
 
-=LDR  10038nmm  2200000 a 4500
+=LDR  10040nmm  2200000 a 4500
 =001  006627
 =003  AR-QuEMBA
-=005  20260629000000.0
-=008  127020n        ||||||||||||||000 | spa||
+=005  20261126000000.0
+=008  127020s2002    ||||||||||||||000 | spa||
+=020  ##$a9509949876
 =040  ##$cAR-QuEMBA
-=700  0#$aJosé Luis Caivano$eeditor
-=700  0#$aRodrigo Hugo Amuchástegui$eeditor
-=245  10$aArgenColor 2000 : actas del quinto congreso argentino del color
-=260  ##$aBuenos Aires : Grupo Argentino del Color, 2002
+=700  1#$aCaivano, Jose Luis$eeditor
+=700  1#$aAmuchástegui, Rodrigo Hugo$eeditor
+=245  10$aArgenColor 2000$bActas del quinto Congreso Argentino del Color
+=260  ##$aBuenos Aires $bGrupo Argentino del Color$c2002
+=300  0#$a557 p.
 =505  0#$tEl color en las artes y la cultura - El color en el diseño y la arquitectura -- Tecnología, sistemática y visión del color
 =942  ##$cBK
-=952  ##$p6627$10$2ddc$aLPL$bLPL$c$k$oAPV - 032 $e$5$7
+=952  ##$p6627$10$2ddc$aLPL$bLPL$c$kDON$o752 CAI$e$5$7
 
 =LDR  10051nmm  2200000 a 4500
 =001  006628
@@ -132407,16 +132411,14 @@
 =942  ##$cBK
 =952  ##$p10234$10$2ddc$aLPL$bLPL$c$k$o759.982 GEN$e$5$7
 
-=LDR  10007nmm  2200000 a 4500
+=LDR  10001nmm  2200000 a 4500
 =001  010235
 =003  AR-QuEMBA
-=005  20260629000000.0
+=005  20261126000000.0
 =008  296020n        ||||||||||||||000 | spa||
 =040  ##$cAR-QuEMBA
-=100  1#$aShepard, Rob
-=245  10$aGuía de fotografía digital
 =942  ##$cBK
-=952  ##$p10235$10$2ddc$aLPL$bLPL$c$k$o775 SHE$e$5$7
+=952  ##$p10235$10$2ddc$aLPL$bLPL$c$k$o$e$5$7
 
 =LDR  10015nmm  2200000 a 4500
 =001  010236
