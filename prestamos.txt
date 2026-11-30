@@ -459,11 +459,6 @@ INV: 8149
 RETIRÓ EL: 28/04/2026
 PRESTADO
 
-LIBRO: Estética : historia y fundamentos
-INV: 9400
-RETIRÓ EL: 04/05/2026
-PRESTADO
-
 LIBRO: Contra-pedagogías de la crueldad
 INV: 3237
 RETIRÓ EL: 07/05/2026
@@ -632,16 +627,6 @@ PRESTADO
 LIBRO: El saber didactico
 INV: 7395
 RETIRÓ EL: 08/09/2026
-PRESTADO
-
-LIBRO: Educacion Sexual Integral
-INV: 8854
-RETIRÓ EL: 08/09/2026
-PRESTADO
-
-LIBRO: Aprendiendo de la experiencia
-INV: 6295
-RETIRÓ EL: 15/09/2026
 PRESTADO
 
 LIBRO: El principito
@@ -819,23 +804,8 @@ INV: 2534
 RETIRÓ EL: 05/11/2026
 PRESTADO
 
-LIBRO: Los movimientos del pop
-INV: 501
-RETIRÓ EL: 05/11/2026
-PRESTADO
-
 LIBRO: Donde viven los monstruos
 INV: 7372
-RETIRÓ EL: 10/11/2026
-PRESTADO
-
-LIBRO: Huevos fritos . 1
-INV: 6728
-RETIRÓ EL: 10/11/2026
-PRESTADO
-
-LIBRO: Gaturro. 4
-INV: 8141
 RETIRÓ EL: 10/11/2026
 PRESTADO
 
@@ -851,31 +821,6 @@ PRESTADO
 
 LIBRO: Mafalda y sus amigos (seleccion) 5 ejemplares
 INV: 3326
-RETIRÓ EL: 10/11/2026
-PRESTADO
-
-LIBRO: Los autónomatas  del desierto
-INV: 7371
-RETIRÓ EL: 10/11/2026
-PRESTADO
-
-LIBRO: Yo conmigo
-INV: 3492
-RETIRÓ EL: 10/11/2026
-PRESTADO
-
-LIBRO: Civil War II
-INV: 9510
-RETIRÓ EL: 10/11/2026
-PRESTADO
-
-LIBRO: El invencible Iron Man. 3
-INV: 9512
-RETIRÓ EL: 10/11/2026
-PRESTADO
-
-LIBRO: Dragonball
-INV: 10179
 RETIRÓ EL: 10/11/2026
 PRESTADO
 
@@ -912,21 +857,6 @@ PRESTADO
 LIBRO: Muralismo mexicano
 INV: 406
 RETIRÓ EL: 18/11/2026
-PRESTADO
-
-LIBRO: Cyber Six. 2
-INV: 9230
-RETIRÓ EL: 20/11/2026
-PRESTADO
-
-LIBRO: Cyber Six. 3
-INV: 9231
-RETIRÓ EL: 20/11/2026
-PRESTADO
-
-LIBRO: Ciber Six. 4
-INV: 9229
-RETIRÓ EL: 20/11/2026
 PRESTADO
 
 LIBRO: La musica del barroco
@@ -967,4 +897,19 @@ PRESTADO
 LIBRO: Historia de la pintura. 2
 INV: 6060
 RETIRÓ EL: 26/11/2026
+PRESTADO
+
+LIBRO: Irish Coffee
+INV: 9313
+RETIRÓ EL: 27/11/2026
+PRESTADO
+
+LIBRO: El último refugio
+INV: 7375
+RETIRÓ EL: 27/11/2026
+PRESTADO
+
+LIBRO: A Go Go
+INV: 9232
+RETIRÓ EL: 27/11/2026
 PRESTADO
