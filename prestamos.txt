@@ -454,11 +454,6 @@ INV: 7565
 RETIRÓ EL: 21/04/2026
 PRESTADO
 
-LIBRO: Antropología del cuerpo y modernidad
-INV: 8149
-RETIRÓ EL: 28/04/2026
-PRESTADO
-
 LIBRO: Contra-pedagogías de la crueldad
 INV: 3237
 RETIRÓ EL: 07/05/2026
@@ -592,11 +587,6 @@ PRESTADO
 LIBRO: Heartstopper
 INV: 9659
 RETIRÓ EL: 17/07/2026
-PRESTADO
-
-LIBRO: Una psicoterapia por el arte : teoría y técnica
-INV: 5956
-RETIRÓ EL: 12/08/2026
 PRESTADO
 
 LIBRO: Dragon Ball. 12

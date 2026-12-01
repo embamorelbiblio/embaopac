@@ -29126,20 +29126,20 @@
 =942  ##$cBK
 =952  ##$p2259$10$2ddc$aLPL$bLPL$c$k$o709.8209036 ALO$e$5$7
 
-=LDR  10023nmc  2200000 a 4500
+=LDR  10033nmc  2200000 a 4500
 =001  002260
 =003  AR-QuEMBA
-=005  20260630000000.0
+=005  20261130000000.0
 =008  055020s2015    ||||||||||||||000 | spa||
 =040  ##$cAR-QuEMBA
 =700  1#$aGonzalez, Horacio$edirector
-=245  10$aEx-lib-ris$bLa heraldica de los libros.
+=245  10$aEx-libris : la heráldica de los libros [recurso electrónico]
 =260  ##$aBuenos Aires$bBiblioteca Nacional$c2015
 =300  0#$a47 p.
 =490  #0$aEX LIBRIS de la Biblioteca Nacional
-=500  0#$aFotocopia anillada
+=856  ##$nhttps://www.bn.gov.ar/micrositios/admin_assets/issues/files/5cbf973fa5c6364e4ba65486e3ed22a8.pdf
 =942  ##$cBK
-=952  ##$p2260$10$2ddc$aLPL$bLPL$c$k$o769.52 GON$e$5$7
+=952  ##$p2260$10$2ddc$aLPL$bLPL$c$kDON$o769.52 GON$e$5$7
 
 =LDR  10020nmc  2200000 a 4500
 =001  002261
@@ -37609,18 +37609,20 @@
 =942  ##$cBK
 =952  ##$p2952$10$2ddc$aLPL$bLPL$c$k$o760 OBR$e$5$7
 
-=LDR  10016nmm  2200000 a 4500
+=LDR  10035nmm  2200000 a 4500
 =001  002953
 =003  AR-QuEMBA
-=005  20260630000000.0
+=005  20261130000000.0
 =008  195020s1930    ||||||||||||||000 | spa||
 =040  ##$cAR-QuEMBA
-=100  1#$aYasares Blanco, Ricardo
+=100  1#$aYesares Blanco, Ricardo
 =245  10$aEl grabado y el pirograbado
-=260  ##$aMadrid- Barcelona- Buenos Aires$bCia. Ibero-Americana$c1930
+=260  ##$aMadrid$bIbero-Americana$c1930
 =300  0#$a140 p.
+=505  0#$tEL GRABADO : Introducción (p. 9) -- Disposición del taller de grabado (p. 29) -- Grabado a los ácidos (p. 51)
+=505  0#$tEL PIROGRABADO : El pirograbado en madera (p. 99) -- Pirograbado en terciopelo (p. 131) -- El pirograbado sobre el cuero (p. 139)
 =942  ##$cBK
-=952  ##$p2953$10$2ddc$aLPL$bLPL$c$kDON$o760 BLA$e$5$7
+=952  ##$p2953$10$2ddc$aLPL$bLPL$c$kDON$o745.5 YES$e$5$7
 
 =LDR  10010nmm  2200000 a 4500
 =001  002954
@@ -79595,10 +79597,10 @@
 =942  ##$cBK
 =952  ##$p6396$10$2ddc$aLPL$bLPL$c$k$oTyD-020 $e$5$7
 
-=LDR  10014nmc  2200000 a 4500
+=LDR  10077nmc  2200000 a 4500
 =001  006397
 =003  AR-QuEMBA
-=005  20260629000000.0
+=005  20261130000000.0
 =008  117120s1992    ||||||||||||||000 | spa||
 =020  ##$a8477010986
 =040  ##$cAR-QuEMBA
@@ -79606,9 +79608,10 @@
 =245  10$aPirograbado
 =260  ##$aEspaña$bIberoamericanas Quorum$c1992
 =300  0#$a77 p.
-=490  #0$aEscuela de Artesanias
+=490  #0$aEscuela de Artesanía ; 16
+=505  0#$tEl pirograbado y sus elementos (p. 9) -- Puntas y trazos (p. 10) -- Sencilla caja para iniciarse (p. 11) -- Un tarjetero naif (p. 15) -- Decoración para un -brik- (p. 21) -- La intención en el trazo del pirógrafo (p. 25) -- Estuche multiuso (p. 29) -- Decoración para un reloj (p. 34) -- Fino estuche para puros (p. 49) -- Alegre paisaje para un revistero (p. 43) -- Marco para un retrato (p. 48) -- Diseño y color en un cuadro (p. 53) -- Pirograbado sobre cuero (p. 57) -- Gran paisaje urbano (p. 61) -- Retrato del diestro -Frascuelo- (p. 65) -- Escena pirograbada en tela (p. 70) -- Imitación de un motivo medieval (p. 73)
 =942  ##$cBK
-=952  ##$p6397$10$2ddc$aLPL$bLPL$c$kDON$o760 CON$e$5$7
+=952  ##$p6397$10$2ddc$aLPL$bLPL$c$kDON$o745.5 PIR$e$5$7
 
 =LDR  10006nmm  2200000 a 4500
 =001  006398
@@ -82599,18 +82602,20 @@
 =942  ##$cBK
 =952  ##$p6623$10$2ddc$aLPL$bLPL$c$kDON$o752 CAI$e$5$7
 
-=LDR  10018nmm  2200000 a 4500
+=LDR  10023nmm  2200000 a 4500
 =001  006624
 =003  AR-QuEMBA
-=005  20260629000000.0
-=008  127020n        ||||||||||||||000 | spa||
+=005  20261130000000.0
+=008  127020s2008    ||||||||||||||000 | spa||
+=020  ##$a9789872470715
 =040  ##$cAR-QuEMBA
-=700  0#$aJosé Luis Caivano
-=700  0#$aMabel Amanda López
+=700  1#$aCaivano, Jose Luis$ecompilador
+=700  1#$aLópez, Mabel Amanda$ecompilador
 =245  10$aColor : arquitectura, diseño, artes y cultura
-=260  ##$aBuenos Aires : Grupo Argentino del Color : 2008
+=260  ##$aBuenos Aires $bGrupo Argentino del Color$c2008
+=300  0#$a249 p.
 =942  ##$cBK
-=952  ##$p6624$10$2ddc$aLPL$bLPL$c$k$oAPV - 029 $e$5$7
+=952  ##$p6624$10$2ddc$aLPL$bLPL$c$kDON$o752 CAI$e$5$7
 
 =LDR  10049nmm  2200000 a 4500
 =001  006625
@@ -97582,12 +97587,16 @@
 =942  ##$cBK
 =952  ##$p7710$10$2ddc$aLPL$bLPL$c$kDON$o793.2 BEA$e$5$7
 
-=LDR  10001nmm  2200000 a 4500
+=LDR  10017nmm  2200000 a 4500
 =001  007711
 =003  AR-QuEMBA
-=005  20261110000000.0
+=005  20261130000000.0
 =008  109020n        ||||||||||||||000 | spa||
 =040  ##$cAR-QuEMBA
+=100  1#$aCenturión, Marcos
+=245  10$aA contramarea : el teatro independiente en declive en las aguas quilmeñas
+=600  14$aBattaglia, María Laura
+=653  ##$aTesis y disertaciones académicas
 =942  ##$cBK
 =952  ##$p7711$10$2ddc$aLPL$bLPL$c$k$o$e$5$7
 
@@ -127980,17 +127989,20 @@
 =942  ##$cBK
 =952  ##$p9908$10$2ddc$aLPL$bLPL$c$k$o788 WAS$e$51$71
 
-=LDR  10015nmm  2200000 a 4500
+=LDR  10026nmm  2200000 a 4500
 =001  009909
 =003  AR-QuEMBA
-=005  20260629000000.0
-=008  215020n        ||||||||||||||000 | spa||
+=005  20261130000000.0
+=008  215020s2006    ||||||||||||||000 | spa||
+=020  ##$a8479536284
 =040  ##$cAR-QuEMBA
 =100  1#$aEdwards, Betty
-=245  10$aEl color : un método para dominar el arte de combinar los colores [fotocopia]
-=260  ##$aNavarra : Urano, 2006
+=245  10$aEl color : un método para dominar el arte de combinar los colores [fotocopia]$bUn método para dominar el arte de combinar los colores
+=260  ##$aNavarra : Urano, 2006$bUrano$c2006
+=300  0#$a202 p.
+=500  0#$aFotocopia anillada
 =942  ##$cBK
-=952  ##$p9909$10$2ddc$aLPL$bLPL$c$kDON$oEDW$e$5$7
+=952  ##$p9909$10$2ddc$aLPL$bLPL$c$kDON$o752 EDW$e$5$7
 
 =LDR  10025nmm  2200000 a 4500
 =001  009910
