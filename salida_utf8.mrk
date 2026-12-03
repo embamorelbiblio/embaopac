@@ -97587,18 +97587,19 @@
 =942  ##$cBK
 =952  ##$p7710$10$2ddc$aLPL$bLPL$c$kDON$o793.2 BEA$e$5$7
 
-=LDR  10017nmm  2200000 a 4500
+=LDR  10040nmm  2200000 a 4500
 =001  007711
 =003  AR-QuEMBA
-=005  20261130000000.0
+=005  20261201000000.0
 =008  109020n        ||||||||||||||000 | spa||
 =040  ##$cAR-QuEMBA
 =100  1#$aCenturión, Marcos
+=700  1#$aBattaglia, María Laura$edocente
 =245  10$aA contramarea : el teatro independiente en declive en las aguas quilmeñas
-=600  14$aBattaglia, María Laura
 =653  ##$aTesis y disertaciones académicas
-=942  ##$cBK
-=952  ##$p7711$10$2ddc$aLPL$bLPL$c$k$o$e$5$7
+=856  ##$nhttps://drive.google.com/file/d/1l0LjCTCjOa0MLha8CVBQHzwHdhgwqXJE/view?usp=sharing
+=942  ##$cCF
+=952  ##$p7711$10$2ddc$aLPL$bLPL$c$k$o378.242 $e$5$7
 
 =LDR  10001nmm  2200000 a 4500
 =001  007712
@@ -135660,3 +135661,13 @@
 =245  10$aAdiestramiento elemental para musicos
 =942  ##$cBK
 =952  ##$p10474$10$2ddc$aLPL$bLPL$c$k$o$e$5$7
+
+=LDR  10002nmm  2200000 a 4500
+=001  010475
+=003  AR-QuEMBA
+=005  20261201000000.0
+=008  016120n        ||||||||||||||000 | spa||
+=040  ##$cAR-QuEMBA
+=245  10$aSIN TITULO
+=942  ##$cCF
+=952  ##$p10475$10$2ddc$aLPL$bLPL$c$k$o$e$5$7
