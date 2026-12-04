@@ -7189,18 +7189,18 @@
 =942  ##$cBK
 =952  ##$p543$10$2ddc$aLPL$bLPL$c$k$o741.6 LOO$e$51$71
 
-=LDR  10015nmm  2200000 a 4500
+=LDR  10017nmm  2200000 a 4500
 =001  000544
 =003  AR-QuEMBA
-=005  20260630000000.0
+=005  20261203000000.0
 =008  306020n        ||||||||||||||000 | spa||
 =040  ##$cAR-QuEMBA
 =100  1#$aMartin, Judy
 =245  10$aColor, percepcion y uso en la pintura
-=260  ##$aEditorial Blume
+=260  ##$bBlume
 =505  0#$tIncluye modelado con color (p. 93-94) y modelado tonal (p. 78, 90-93, 100-101)
 =942  ##$cBK
-=952  ##$p544$10$2ddc$aLPL$bLPL$c$k$oAPV-005 $e$5$7
+=952  ##$p544$10$2ddc$aLPL$bLPL$c$kDON$o752 MAR$e$5$7
 
 =LDR  10021nmc  2200000 a 4500
 =001  000545
@@ -29137,7 +29137,7 @@
 =260  ##$aBuenos Aires$bBiblioteca Nacional$c2015
 =300  0#$a47 p.
 =490  #0$aEX LIBRIS de la Biblioteca Nacional
-=856  ##$nhttps://www.bn.gov.ar/micrositios/admin_assets/issues/files/5cbf973fa5c6364e4ba65486e3ed22a8.pdf
+=856  ##$uhttps://www.bn.gov.ar/micrositios/admin_assets/issues/files/5cbf973fa5c6364e4ba65486e3ed22a8.pdf
 =942  ##$cBK
 =952  ##$p2260$10$2ddc$aLPL$bLPL$c$kDON$o769.52 GON$e$5$7
 
@@ -79689,16 +79689,19 @@
 =942  ##$cBK
 =952  ##$p6403$10$2ddc$aLPL$bLPL$c$k$oTyD-027 $e$5$7
 
-=LDR  10005nmm  2200000 a 4500
+=LDR  10016nmm  2200000 a 4500
 =001  006404
 =003  AR-QuEMBA
-=005  20260629000000.0
-=008  296020n        ||||||||||||||000 | spa||
+=005  20261203000000.0
+=008  296020s1992    ||||||||||||||000 | spa||
+=020  ##$a8487809650
 =040  ##$cAR-QuEMBA
-=245  10$aGouache y pintura mural
-=260  ##$aEdiciones Genesis S.A.
+=700  1#$aGash, Manuel$eeditor
+=245  10$aTecnicas de pintura y diseño$bGouache y pintura mural
+=260  ##$aMadrid$bGenesis$c1992
+=300  0#$a47 p.
 =942  ##$cBK
-=952  ##$p6404$10$2ddc$aLPL$bLPL$c$k$oTyD-028 $e$5$7
+=952  ##$p6404$10$2ddc$aLPL$bLPL$c$k$o752 GAS$e$5$7
 
 =LDR  10009nmm  2200000 a 4500
 =001  006405
@@ -97587,19 +97590,20 @@
 =942  ##$cBK
 =952  ##$p7710$10$2ddc$aLPL$bLPL$c$kDON$o793.2 BEA$e$5$7
 
-=LDR  10040nmm  2200000 a 4500
+=LDR  10036nmm  2200000 a 4500
 =001  007711
 =003  AR-QuEMBA
-=005  20261201000000.0
+=005  20261203000000.0
 =008  109020n        ||||||||||||||000 | spa||
 =040  ##$cAR-QuEMBA
 =100  1#$aCenturión, Marcos
 =700  1#$aBattaglia, María Laura$edocente
 =245  10$aA contramarea : el teatro independiente en declive en las aguas quilmeñas
-=653  ##$aTesis y disertaciones académicas
-=856  ##$nhttps://drive.google.com/file/d/1l0LjCTCjOa0MLha8CVBQHzwHdhgwqXJE/view?usp=sharing
-=942  ##$cCF
-=952  ##$p7711$10$2ddc$aLPL$bLPL$c$k$o378.242 $e$5$7
+=502  ##$aTesina de pregrado (Profesorado en Artes Visuales) - Escuela Municipal de Bellas Artes Carlos Morel, Quilmes, 2025
+=655  ##$cTesis y disertaciones académicas
+=856  ##$uhttps://drive.google.com/file/d/1l0LjCTCjOa0MLha8CVBQHzwHdhgwqXJE/view?usp=sharing
+=942  ##$cBK
+=952  ##$p7711$10$2ddc$aLPL$bLPL$cRD$k$o$e$5$7
 
 =LDR  10001nmm  2200000 a 4500
 =001  007712
@@ -135662,12 +135666,34 @@
 =942  ##$cBK
 =952  ##$p10474$10$2ddc$aLPL$bLPL$c$k$o$e$5$7
 
-=LDR  10002nmm  2200000 a 4500
+=LDR  10034nmm  2200000 a 4500
 =001  010475
 =003  AR-QuEMBA
-=005  20261201000000.0
+=005  20261203000000.0
 =008  016120n        ||||||||||||||000 | spa||
 =040  ##$cAR-QuEMBA
-=245  10$aSIN TITULO
-=942  ##$cCF
-=952  ##$p10475$10$2ddc$aLPL$bLPL$c$k$o$e$5$7
+=100  1#$aPernía, Cristian
+=700  1#$aBattaglia, María Laura$edocente
+=245  10$aArtes visuales en el conurbano : ¿hacia una resignificación del territorio?
+=502  ##$aTesina de pregrado (Profesorado en Artes Visuales) - Escuela Municipal de Bellas Artes Carlos Morel, Quilmes, 2024
+=655  ##$cTesis y disertaciones académicas
+=856  ##$uhttps://drive.google.com/file/d/1eUh6fNkukl-26kMnspylp_L_Lutgzt9x/view?usp=sharing
+=942  ##$cBK
+=952  ##$p10475$10$2ddc$aLPL$bLPL$cRD$k$o$e$5$7
+
+=LDR  10027nmc  2200000 a 4500
+=001  010476
+=003  AR-QuEMBA
+=005  20261203000000.0
+=008  036120n        ||||||||||||||000 | spa||
+=020  ##$a8479151250
+=040  ##$cAR-QuEMBA
+=100  1#$aFonti, Daniela
+=700  1#$aJanés, Clara$etraductor
+=245  10$aVan Eyck
+=260  ##$aValencia : Rayuela, 1992
+=300  0#$a16 p.$bil.
+=490  #0$aLos genios universales de la pintura / Miguel A. Ballabriga
+=505  0#$tEl artista (p. 5) -- Su obra (p. 17)
+=942  ##$cBK
+=952  ##$p10476$10$2ddc$aLPL$bLPL$c$kDON$o759.03 FON$eYolanda Davies$5$7
