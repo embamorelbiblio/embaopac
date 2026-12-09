@@ -619,21 +619,6 @@ INV: 10417
 RETIRÓ EL: 22/09/2026
 PRESTADO
 
-LIBRO: El horror de Dunwich
-INV: 10422
-RETIRÓ EL: 24/09/2026
-PRESTADO
-
-LIBRO: Para comprender a lacan
-INV: 5690
-RETIRÓ EL: 24/09/2026
-PRESTADO
-
-LIBRO: Epistolario-1873-1883
-INV: 2901
-RETIRÓ EL: 24/09/2026
-PRESTADO
-
 LIBRO: Transitar la formación pedagógica
 INV: 7390
 RETIRÓ EL: 28/09/2026
@@ -892,4 +877,9 @@ PRESTADO
 LIBRO: Educacion estética
 INV: 2351
 RETIRÓ EL: 03/12/2026
+PRESTADO
+
+LIBRO: Proyecto de una psicologia para neurologos y otros ens
+INV: 2883
+RETIRÓ EL: 04/12/2026
 PRESTADO
