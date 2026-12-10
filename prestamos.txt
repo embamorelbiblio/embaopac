@@ -844,31 +844,6 @@ INV: 5622
 RETIRÓ EL: 25/11/2026
 PRESTADO
 
-LIBRO: La maravillosa aventura del hombre en el arte : apuntes
-INV: 1152
-RETIRÓ EL: 26/11/2026
-PRESTADO
-
-LIBRO: Historia de la pintura. 2
-INV: 6060
-RETIRÓ EL: 26/11/2026
-PRESTADO
-
-LIBRO: Irish Coffee
-INV: 9313
-RETIRÓ EL: 27/11/2026
-PRESTADO
-
-LIBRO: El último refugio
-INV: 7375
-RETIRÓ EL: 27/11/2026
-PRESTADO
-
-LIBRO: A Go Go
-INV: 9232
-RETIRÓ EL: 27/11/2026
-PRESTADO
-
 LIBRO: Historia de la fealdad
 INV: 2383
 RETIRÓ EL: 03/12/2026
@@ -882,4 +857,19 @@ PRESTADO
 LIBRO: Proyecto de una psicologia para neurologos y otros ens
 INV: 2883
 RETIRÓ EL: 04/12/2026
+PRESTADO
+
+LIBRO: Volverse público : las transformaciones del arte en el ágora contemporánea
+INV: 9056
+RETIRÓ EL: 09/12/2026
+PRESTADO
+
+LIBRO: Arte y militancia
+INV: 3241
+RETIRÓ EL: 09/12/2026
+PRESTADO
+
+LIBRO: Arte y revolucion en América Latina
+INV: 3239
+RETIRÓ EL: 09/12/2026
 PRESTADO
